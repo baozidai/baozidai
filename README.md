@@ -25,6 +25,6 @@
 <h3 align="center">🔭 Now</h3>
 <div align="center">
   <p>
-    He has just started a new job.
+    He has been working at a new job since fall 2025.
   </p>
   <p>Also <a href="https://baozidai.me/about/">an about page</a> in Chinese.</p></div>
